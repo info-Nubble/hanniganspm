@@ -895,3 +895,43 @@ html[data-season="winter"] .heroImgSummer {
   min-height: 44px;
   padding: 12px 16px !important;
 }
+/* ===== iPhone fix: Services page layout ===== */
+
+/* Stack service content on mobile */
+@media (max-width: 900px) {
+  .heroInner {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+
+  /* Prevent right-column cards from shrinking */
+  .panelCard {
+    width: 100%;
+  }
+
+  /* Improve bullet readability on iOS */
+  .bullets li {
+    line-height: 1.5;
+  }
+
+  /* Prevent card edge clipping on Safari */
+  .heroCard {
+    overflow: visible;
+  }
+}
+
+/* Extra-tight iPhone widths */
+@media (max-width: 480px) {
+  .heroCard {
+    padding: 14px;
+  }
+
+  .panelCard {
+    padding: 14px;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+  }
+}
