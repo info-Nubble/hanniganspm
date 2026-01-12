@@ -1,9 +1,10 @@
 export const SITE = {
   name: "Hannigan's Property Maintenance, LLC",
-  phoneDisplay: "(207) 251-5385",
-  phoneTel: "+12072515385",
+  phoneDisplay: "(207) 337-9728",
+  phoneTel: "+12073379728",
+  textTel: "+12073379728", // <-- ADD THIS
   email: "info@hanniganspm.com",
-  town: "York, ME",
-  serviceAreaShort: "York, York Beach, Cape Neddick, Eliot, Kittery, and nearby Southern Maine coastal communities.",
+  town: "York, Maine",
+  serviceAreaShort: "York • York Beach • Cape Neddick • Ogunquit • Wells • Eliot • Kittery",
   facebook: "https://www.facebook.com/hanniganspm",
-};
+} as const;

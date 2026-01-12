@@ -27,7 +27,8 @@ export default function MobileActionBar() {
   if (hideOn.includes(pathname)) return null;
 
   const quoteHref = "/contact#quote";
-  const smsHref = SITE.textTel ? `sms:${SITE.textTel}` : `sms:${SITE.phoneTel}`;
+  const smsHref = `sms:${SITE.phoneTel}`;
+
 
   return (
     <div className="mobileActionBar" role="navigation" aria-label="Quick actions">
